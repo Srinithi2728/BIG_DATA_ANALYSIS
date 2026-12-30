@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1798514321564,"sparkVersion":"3.5.10","uid":"VectorAssembler_1f08ecbdc82c","paramMap":{"inputCols":["out_deg","out_amt","in_deg","in_amt","in_amt_cv"],"outputCol":"features"},"defaultParamMap":{"outputCol":"VectorAssembler_1f08ecbdc82c__output","handleInvalid":"error"}}

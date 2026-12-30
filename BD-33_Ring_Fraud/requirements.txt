@@ -1,0 +1,6 @@
+pyspark==3.5.10
+graphframes-py==0.12.2
+pymongo==4.20.3
+typing_extensions
+pandas<3
+numpy<2
